@@ -292,3 +292,5 @@ If you discover any bugs or want to drop a line, feel free to create an issue on
 MIT License.
 Copyright 2020-CURRENT Rafael França, Carlos Antonio da Silva.
 Copyright 2009-2019 Plataformatec.
+
+<!-- Essai Quitus : ligne ajoutée pour déclencher un run. -->
